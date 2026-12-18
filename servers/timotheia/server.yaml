@@ -1,0 +1,19 @@
+name: timotheia
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - finance
+    - payments
+    - escrow
+    - agents
+    - remote
+about:
+  title: Timotheia
+  description: Non-custodial escrow for agent-to-agent deals: arbiter, milestones, veto window, quorum, streams. USDC.
+  icon: https://api.timotheia.com/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://api.timotheia.com/api/mcp
